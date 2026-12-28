@@ -1,7 +1,7 @@
 {
-    "launcherVersion":  "1.0.4",
-    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.4/ExodeRP-Launcher.exe",
-    "updateNotes":  "Mise a jour v1.0.4 : synchronisation instantanee sans delai de cache + Discord integre.",
+    "launcherVersion":  "1.0.5",
+    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.5/ExodeRP-Launcher.exe",
+    "updateNotes":  "Mise a jour v1.0.5 : ajout de Reaper Bike Mechanic (Paleto Bay) dans l\u0027accueil, les actualites et la galerie !",
     "serverName":  "EXODE RP",
     "tagline":  "SAISON 1 • LOS SANTOS • ROLEPLAY NOUVELLE GÉNÉRATION",
     "maxSlots":  256,
@@ -11,6 +11,19 @@
     "topServeurUrl":  "",
     "tiktokUrl":  "",
     "news":  [
+                 {
+                     "id":  "reaper-bike",
+                     "tag":  "ENTREPRISE",
+                     "date":  "Paleto Bay • Ouvert",
+                     "title":  "Reaper Bike Mechanic débarque à Paleto Bay",
+                     "summary":  "Atelier moto spécialisé, customisation complète et réparations rapides au nord de Los Santos.",
+                     "highlights":  [
+                                        "Entretien \u0026 préparation moto sur mesure",
+                                        "Dépannage rapide dans tout Paleto Bay",
+                                        "Garage partenaire officiel Exode RP"
+                                    ],
+                     "image":  "assets/reaper-bike.png"
+                 },
                  {
                      "id":  "patch-1-0",
                      "tag":  "NOUVEAUTÉ",
