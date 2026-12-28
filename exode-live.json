@@ -1,7 +1,7 @@
 {
-    "launcherVersion":  "1.0.1",
-    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.1/ExodeRP-Launcher.exe",
-    "updateNotes":  "Nouvelle page Équipe Staff (Fonda, Admin, Dev, Mapper) et améliorations.",
+    "launcherVersion":  "1.0.2",
+    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.2/ExodeRP-Launcher.exe",
+    "updateNotes":  "Mise a jour v1.0.2 : logo officiel Exode RP (Discord) applique a toute l\u0027equipe Staff !",
     "serverName":  "EXODE RP",
     "tagline":  "SAISON 1 • LOS SANTOS • ROLEPLAY NOUVELLE GÉNÉRATION",
     "maxSlots":  256,
@@ -59,7 +59,7 @@
                       "role":  "Fondateur",
                       "tier":  "founder",
                       "bio":  "Direction générale, vision du projet et supervision d\u0027Exode RP.",
-                      "avatar":  "assets/logo-emblem.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   },
                   {
                       "name":  "DUBE",
@@ -67,7 +67,7 @@
                       "role":  "Fondateur",
                       "tier":  "founder",
                       "bio":  "Direction générale, gestion serveur et coordination de l\u0027équipe.",
-                      "avatar":  "assets/logo-emblem.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   },
                   {
                       "name":  "FROST",
@@ -75,7 +75,7 @@
                       "role":  "Administrateur",
                       "tier":  "admin",
                       "bio":  "Administration générale, suivi des dossiers et modération en ville.",
-                      "avatar":  "assets/staff-admin.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   },
                   {
                       "name":  "MIKEMTL13",
@@ -83,7 +83,7 @@
                       "role":  "Administrateur",
                       "tier":  "admin",
                       "bio":  "Administration RP, encadrement des scènes et support joueurs.",
-                      "avatar":  "assets/staff-admin.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   },
                   {
                       "name":  "RS_DEV",
@@ -91,7 +91,7 @@
                       "role":  "Développeur",
                       "tier":  "dev",
                       "bio":  "Développement des scripts, systèmes exclusifs et optimisation serveur.",
-                      "avatar":  "assets/staff-dev.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   },
                   {
                       "name":  "KISH",
@@ -99,7 +99,7 @@
                       "role":  "Mapper",
                       "tier":  "mapper",
                       "bio":  "Création de mappings exclusifs, intérieurs et aménagements Los Santos.",
-                      "avatar":  "assets/staff-mapper.png"
+                      "avatar":  "assets/avatar-square.jpg"
                   }
               ],
     "rules":  [
