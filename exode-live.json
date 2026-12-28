@@ -1,7 +1,7 @@
 {
-    "launcherVersion":  "1.0.2",
-    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.2/ExodeRP-Launcher.exe",
-    "updateNotes":  "Mise a jour v1.0.2 : logo officiel Exode RP (Discord) applique a toute l\u0027equipe Staff !",
+    "launcherVersion":  "1.0.3",
+    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.3/ExodeRP-Launcher.exe",
+    "updateNotes":  "Mise a jour v1.0.3 : logos Discord unifies pour le Staff + correctif de mise a jour automatique.",
     "serverName":  "EXODE RP",
     "tagline":  "SAISON 1 • LOS SANTOS • ROLEPLAY NOUVELLE GÉNÉRATION",
     "maxSlots":  256,
