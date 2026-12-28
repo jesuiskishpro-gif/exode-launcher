@@ -1,0 +1,207 @@
+{
+    "launcherVersion":  "1.0.1",
+    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.1/ExodeRP-Launcher.exe",
+    "updateNotes":  "Nouvelle page Équipe Staff (Fonda, Admin, Dev, Mapper) et améliorations.",
+    "serverName":  "EXODE RP",
+    "tagline":  "SAISON 1 • LOS SANTOS • ROLEPLAY NOUVELLE GÉNÉRATION",
+    "maxSlots":  256,
+    "discordUrl":  "https://discord.gg/",
+    "websiteUrl":  "",
+    "shopUrl":  "",
+    "topServeurUrl":  "",
+    "tiktokUrl":  "",
+    "news":  [
+                 {
+                     "id":  "patch-1-0",
+                     "tag":  "NOUVEAUTÉ",
+                     "date":  "Saison 1 • Ouverture",
+                     "title":  "Bienvenue sur le Launcher Officiel Exode RP",
+                     "summary":  "Connexion en 1 clic, statut des joueurs en temps réel, nettoyage intelligent du cache FiveM et accès direct à la communauté.",
+                     "highlights":  [
+                                        "Connexion directe fivem:// \u0026 copie rapide F8",
+                                        "Nettoyeur de cache sécurisé (préserve game-storage)",
+                                        "Statut live des slots, ping serveur et liste des joueurs",
+                                        "Interface fluide optimisée pour vos sessions RP"
+                                    ],
+                     "image":  "assets/banner-wide.jpg"
+                 },
+                 {
+                     "id":  "city-life",
+                     "tag":  "VILLE \u0026 ÉCONOMIE",
+                     "date":  "Exode RP • Gameplay",
+                     "title":  "Une économie réaliste et des opportunités infinies",
+                     "summary":  "Entreprises privées, forces de l\u0027ordre équipées, EMS réactifs, concessions exclusives et milieu criminel structuré : tracez votre propre destin.",
+                     "highlights":  [
+                                        "Véhicules custom importés et tuning avancé",
+                                        "Métiers légaux \u0026 système d\u0027entreprises joueur",
+                                        "Organisations, territoires et braquages scénarisés"
+                                    ],
+                     "image":  "assets/showcase-crew.jpg"
+                 },
+                 {
+                     "id":  "community-spotlight",
+                     "tag":  "COMMUNAUTÉ",
+                     "date":  "Discord \u0026 Recrutement",
+                     "title":  "Rejoignez le Discord pour vos dossiers \u0026 whitelist",
+                     "summary":  "Déposez vos dossiers d\u0027entreprise ou de gang, consultez les annonces staff et participez aux événements hebdomadaires en ville.",
+                     "highlights":  [
+                                        "Support ticket réactif 7j/7",
+                                        "Événements réguliers et récompenses RP",
+                                        "Règlement clair et staff à l\u0027écoute"
+                                    ],
+                     "image":  "assets/showcase-character.jpg"
+                 }
+             ],
+    "staff":  [
+                  {
+                      "name":  "BOBY",
+                      "badge":  "FONDA",
+                      "role":  "Fondateur",
+                      "tier":  "founder",
+                      "bio":  "Direction générale, vision du projet et supervision d\u0027Exode RP.",
+                      "avatar":  "assets/logo-emblem.png"
+                  },
+                  {
+                      "name":  "DUBE",
+                      "badge":  "FONDA",
+                      "role":  "Fondateur",
+                      "tier":  "founder",
+                      "bio":  "Direction générale, gestion serveur et coordination de l\u0027équipe.",
+                      "avatar":  "assets/logo-emblem.png"
+                  },
+                  {
+                      "name":  "FROST",
+                      "badge":  "ADMIN",
+                      "role":  "Administrateur",
+                      "tier":  "admin",
+                      "bio":  "Administration générale, suivi des dossiers et modération en ville.",
+                      "avatar":  "assets/staff-admin.png"
+                  },
+                  {
+                      "name":  "MIKEMTL13",
+                      "badge":  "ADMIN",
+                      "role":  "Administrateur",
+                      "tier":  "admin",
+                      "bio":  "Administration RP, encadrement des scènes et support joueurs.",
+                      "avatar":  "assets/staff-admin.png"
+                  },
+                  {
+                      "name":  "RS_DEV",
+                      "badge":  "DEV",
+                      "role":  "Développeur",
+                      "tier":  "dev",
+                      "bio":  "Développement des scripts, systèmes exclusifs et optimisation serveur.",
+                      "avatar":  "assets/staff-dev.png"
+                  },
+                  {
+                      "name":  "KISH",
+                      "badge":  "MAPPER",
+                      "role":  "Mapper",
+                      "tier":  "mapper",
+                      "bio":  "Création de mappings exclusifs, intérieurs et aménagements Los Santos.",
+                      "avatar":  "assets/staff-mapper.png"
+                  }
+              ],
+    "rules":  [
+                  {
+                      "category":  "Règles Fondamentales",
+                      "icon":  "shield",
+                      "items":  [
+                                    {
+                                        "title":  "Respect \u0026 Fair-Play",
+                                        "desc":  "Tout propos haineux, harcèlement HRP, triche ou exploitation de bug entraîne un bannissement immédiat."
+                                    },
+                                    {
+                                        "title":  "No MetaGaming / No PowerGaming",
+                                        "desc":  "Séparez strictement vos connaissances HRP et RP. N\u0027imposez jamais d\u0027actions irréalistes sans laisser de réponse possible."
+                                    },
+                                    {
+                                        "title":  "FearRP \u0026 PainRP",
+                                        "desc":  "Valorisez votre vie face à une menace armée et jouez vos blessures de manière crédible après un accident ou une fusillade."
+                                    },
+                                    {
+                                        "title":  "No FreeKill / No CarKill",
+                                        "desc":  "Toute agression ou utilisation d\u0027un véhicule comme arme exige un contexte RP solide et cohérent."
+                                    }
+                                ]
+                  },
+                  {
+                      "category":  "Zones \u0026 Interactions",
+                      "icon":  "map",
+                      "items":  [
+                                    {
+                                        "title":  "Zones Sûres (SafeZones)",
+                                        "desc":  "Hôpital, Commissariat central, Concessionnaire et Pôle Emploi : aucune action criminelle ou braquage n\u0027y est toléré."
+                                    },
+                                    {
+                                        "title":  "Cohérence Vocale",
+                                        "desc":  "Utilisez exclusivement la voix en jeu (push-to-talk conseillé). Les appels Discord en scène RP sont interdits."
+                                    },
+                                    {
+                                        "title":  "Mort RP \u0026 Coma",
+                                        "desc":  "Après une prise en charge EMS, vous ne gardez aucun souvenir précis des circonstances de votre mise au sol."
+                                    }
+                                ]
+                  },
+                  {
+                      "category":  "Légal \u0026 Illégal",
+                      "icon":  "crown",
+                      "items":  [
+                                    {
+                                        "title":  "Forces de l\u0027Ordre \u0026 EMS",
+                                        "desc":  "Respectez les procédures d\u0027arrestation et de soins. Le cop-baiting (provoquer gratuitement la police) est sanctionné."
+                                    },
+                                    {
+                                        "title":  "Braquages \u0026 Prises d\u0027Otages",
+                                        "desc":  "Respectez les quotas minimum de policiers en service et privilégiez toujours la négociation à la fusillade."
+                                    },
+                                    {
+                                        "title":  "Dossiers \u0026 Groupes",
+                                        "desc":  "Tout groupe illégal ou entreprise officielle doit être validé via dossier sur le Discord d\u0027Exode RP."
+                                    }
+                                ]
+                  }
+              ],
+    "keybinds":  [
+                     {
+                         "key":  "F1",
+                         "action":  "Téléphone \u0026 Applications"
+                     },
+                     {
+                         "key":  "F2",
+                         "action":  "Inventaire Personnel"
+                     },
+                     {
+                         "key":  "F3",
+                         "action":  "Menu Animations \u0026 Emotes"
+                     },
+                     {
+                         "key":  "F5",
+                         "action":  "Menu Personnel / Factures"
+                     },
+                     {
+                         "key":  "F6",
+                         "action":  "Menu Métier / Entreprise"
+                     },
+                     {
+                         "key":  "G",
+                         "action":  "Interactions Contextuelles / Fouille"
+                     },
+                     {
+                         "key":  "L",
+                         "action":  "Verrouiller / Déverrouiller Véhicule"
+                     },
+                     {
+                         "key":  "U",
+                         "action":  "Ceinture de Sécurité / Régulateur"
+                     },
+                     {
+                         "key":  "N",
+                         "action":  "Parler (Push-To-Talk / Portée Voix)"
+                     },
+                     {
+                         "key":  "F8",
+                         "action":  "Console FiveM"
+                     }
+                 ]
+}
