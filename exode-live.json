@@ -1,7 +1,7 @@
 {
-    "launcherVersion":  "1.0.8",
-    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.8/ExodeRP-Launcher.exe",
-    "updateNotes":  "Mise a jour v1.0.8 : nettoyage binaire Windows Defender et mise a jour native C#.",
+    "launcherVersion":  "1.0.9",
+    "updateDownloadUrl":  "https://github.com/jesuiskishpro-gif/exode-launcher/releases/download/v1.0.9/ExodeRP-Launcher.exe",
+    "updateNotes":  "Mise a jour v1.0.9 : interface native WPF sans DLL embarquee ni script externe.",
     "serverName":  "EXODE RP",
     "tagline":  "SAISON 1 • LOS SANTOS • ROLEPLAY NOUVELLE GÉNÉRATION",
     "maxSlots":  256,
